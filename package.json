@@ -1,0 +1,48 @@
+{
+  "name": "thailand-dtv-rules",
+  "version": "1.0.0",
+  "description": "Zero-dependency Destination Thailand Visa (DTV) 180-day stay & extension calculator and structured eligibility rules dataset (JSON/CSV).",
+  "type": "module",
+  "main": "./src/index.mjs",
+  "types": "./index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./index.d.ts",
+      "import": "./src/index.mjs"
+    },
+    "./data/dtv-rules.json": "./data/dtv-rules.json"
+  },
+  "files": [
+    "src/",
+    "data/",
+    "index.d.ts",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "test": "node --test test/*.test.mjs"
+  },
+  "keywords": [
+    "thailand",
+    "dtv",
+    "destination-thailand-visa",
+    "digital-nomad",
+    "visa-calculator",
+    "open-data",
+    "typescript",
+    "zero-dependencies"
+  ],
+  "homepage": "https://thaivisa.net/tools/dtv-calculator/",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ThaiVisa/thailand-dtv-rules.git"
+  },
+  "bugs": {
+    "url": "https://github.com/ThaiVisa/thailand-dtv-rules/issues"
+  },
+  "author": "ThaiVisa.net (https://thaivisa.net/)",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18"
+  }
+}
