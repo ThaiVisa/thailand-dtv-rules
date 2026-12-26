@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+title: "Thailand DTV 180-Day Stay Calculator & Eligibility Rules Dataset"
+message: "If you use this DTV dataset or stay calculator, please cite it as below."
+type: dataset
+authors:
+  - name: "ThaiVisa.net"
+    website: "https://thaivisa.net/"
+repository-code: "https://github.com/ThaiVisa/thailand-dtv-rules"
+url: "https://thaivisa.net/tools/dtv-calculator/"
+license: MIT
+version: "1.0.0"
+date-released: "2026-12-26"
+keywords:
+  - thailand
+  - dtv
+  - digital-nomad
+  - open-data
