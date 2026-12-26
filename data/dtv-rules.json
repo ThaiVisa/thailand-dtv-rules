@@ -1,0 +1,38 @@
+{
+  "visaCode": "DTV",
+  "officialName": "Destination Thailand Visa",
+  "validityYears": 5,
+  "entryType": "multiple",
+  "stayPerEntryDays": 180,
+  "extensionPerEntryDays": 180,
+  "maxContinuousStayDays": 360,
+  "financialProofThb": 500000,
+  "officialReference": "https://helsinki.thaiembassy.org/en/publicservice/destination-thailand-visa-dtv",
+  "maintainer": "https://thaivisa.net/tools/dtv-calculator/",
+  "tracks": [
+    {
+      "id": "workcation",
+      "name": "Workcation (Remote Worker / Digital Nomad / Freelancer)",
+      "proofRequired": "Employment contract or certificate outside Thailand, or professional freelancer portfolio",
+      "financialProofThb": 500000,
+      "stayPerEntryDays": 180,
+      "extensionPerEntryDays": 180
+    },
+    {
+      "id": "thai_soft_power",
+      "name": "Thai Soft Power Activities",
+      "proofRequired": "Confirmation letter from certified Muay Thai school, Thai culinary school, medical facility, or seminar/music/sports organizer",
+      "financialProofThb": 500000,
+      "stayPerEntryDays": 180,
+      "extensionPerEntryDays": 180
+    },
+    {
+      "id": "dependent",
+      "name": "Spouse and Dependent Children of DTV Holder",
+      "proofRequired": "Proof of relationship (marriage certificate, birth certificate, or adoption certificate) plus principal DTV holder's visa copy",
+      "financialProofThb": 500000,
+      "stayPerEntryDays": 180,
+      "extensionPerEntryDays": 180
+    }
+  ]
+}
