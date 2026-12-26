@@ -1,0 +1,28 @@
+{
+  "title": "Thailand DTV Rules: Destination Thailand Visa 180-Day Stay Calculator & Structured Eligibility Dataset",
+  "upload_type": "dataset",
+  "description": "<p>Structured open dataset (JSON & CSV) and zero-dependency TypeScript/ES Modules calculator for the Destination Thailand Visa (DTV): 5-year multiple-entry validity, inclusive 180-day stay calculation, +180-day extension date, 90-day TM47 checkpoint, and official eligibility tracks.</p><p>Maintained by <a href=\"https://thaivisa.net/tools/dtv-calculator/\">ThaiVisa.net</a>.</p>",
+  "creators": [
+    {
+      "name": "ThaiVisa.net",
+      "affiliation": "ThaiVisa.net"
+    }
+  ],
+  "license": "MIT",
+  "keywords": [
+    "Thailand",
+    "Destination Thailand Visa",
+    "DTV",
+    "digital nomad visa",
+    "immigration",
+    "open data",
+    "TypeScript"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://thaivisa.net/tools/dtv-calculator/",
+      "relation": "isSupplementTo",
+      "resource_type": "software"
+    }
+  ]
+}
